@@ -70,7 +70,7 @@ No authorization required
 // The following code samples are still beta. For any issue, please report via http://github.com/OpenAPITools/openapi-generator/issues/new
 import KubunoAPI
 
-let refreshRequest = RefreshRequest(refreshToken: "refreshToken_example") // RefreshRequest | Optionnel — clients natifs. Le web envoie le refresh via cookie.
+let refreshRequest = RefreshRequest(refreshToken: "refreshToken_example") // RefreshRequest | Optionnel - clients natifs. Le web envoie le refresh via cookie.
 
 AuthAPI.logout(refreshRequest: refreshRequest) { (response, error) in
     guard error == nil else {
@@ -88,7 +88,7 @@ AuthAPI.logout(refreshRequest: refreshRequest) { (response, error) in
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **refreshRequest** | [**RefreshRequest**](RefreshRequest.md) | Optionnel — clients natifs. Le web envoie le refresh via cookie. | 
+ **refreshRequest** | [**RefreshRequest**](RefreshRequest.md) | Optionnel - clients natifs. Le web envoie le refresh via cookie. | 
 
 ### Return type
 
@@ -117,7 +117,7 @@ No authorization required
 // The following code samples are still beta. For any issue, please report via http://github.com/OpenAPITools/openapi-generator/issues/new
 import KubunoAPI
 
-let refreshRequest = RefreshRequest(refreshToken: "refreshToken_example") // RefreshRequest | Optionnel — clients natifs. Le web envoie le refresh via cookie.
+let refreshRequest = RefreshRequest(refreshToken: "refreshToken_example") // RefreshRequest | Optionnel - clients natifs. Le web envoie le refresh via cookie.
 
 AuthAPI.refresh(refreshRequest: refreshRequest) { (response, error) in
     guard error == nil else {
@@ -135,7 +135,7 @@ AuthAPI.refresh(refreshRequest: refreshRequest) { (response, error) in
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **refreshRequest** | [**RefreshRequest**](RefreshRequest.md) | Optionnel — clients natifs. Le web envoie le refresh via cookie. | 
+ **refreshRequest** | [**RefreshRequest**](RefreshRequest.md) | Optionnel - clients natifs. Le web envoie le refresh via cookie. | 
 
 ### Return type
 

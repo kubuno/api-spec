@@ -3,7 +3,7 @@
 
 Starts from the live core spec (auth / me / modules, generated from code via
 utoipa) and augments it with the mobile-relevant surface that lives in the
-drive module and the push endpoints — documented here from the actual handlers.
+drive module and the push endpoints - documented here from the actual handlers.
 Output: openapi.json (OpenAPI 3.1), the input for client generation.
 """
 import json

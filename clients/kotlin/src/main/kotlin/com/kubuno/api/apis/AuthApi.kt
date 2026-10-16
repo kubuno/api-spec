@@ -137,7 +137,7 @@ open class AuthApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * POST /api/v1/auth/logout
      * 
      * 
-     * @param refreshRequest Optionnel — clients natifs. Le web envoie le refresh via cookie.
+     * @param refreshRequest Optionnel - clients natifs. Le web envoie le refresh via cookie.
      * @return void
      * @throws IllegalStateException If the request is not correctly configured
      * @throws IOException Rethrows the OkHttp execute method exception
@@ -168,7 +168,7 @@ open class AuthApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * POST /api/v1/auth/logout
      * 
      * 
-     * @param refreshRequest Optionnel — clients natifs. Le web envoie le refresh via cookie.
+     * @param refreshRequest Optionnel - clients natifs. Le web envoie le refresh via cookie.
      * @return ApiResponse<Unit?>
      * @throws IllegalStateException If the request is not correctly configured
      * @throws IOException Rethrows the OkHttp execute method exception
@@ -185,7 +185,7 @@ open class AuthApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
     /**
      * To obtain the request config of the operation logout
      *
-     * @param refreshRequest Optionnel — clients natifs. Le web envoie le refresh via cookie.
+     * @param refreshRequest Optionnel - clients natifs. Le web envoie le refresh via cookie.
      * @return RequestConfig
      */
     fun logoutRequestConfig(refreshRequest: RefreshRequest) : RequestConfig<RefreshRequest> {
@@ -208,7 +208,7 @@ open class AuthApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * POST /api/v1/auth/refresh
      * 
      * 
-     * @param refreshRequest Optionnel — clients natifs. Le web envoie le refresh via cookie.
+     * @param refreshRequest Optionnel - clients natifs. Le web envoie le refresh via cookie.
      * @return NativeTokenResponse
      * @throws IllegalStateException If the request is not correctly configured
      * @throws IOException Rethrows the OkHttp execute method exception
@@ -240,7 +240,7 @@ open class AuthApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
      * POST /api/v1/auth/refresh
      * 
      * 
-     * @param refreshRequest Optionnel — clients natifs. Le web envoie le refresh via cookie.
+     * @param refreshRequest Optionnel - clients natifs. Le web envoie le refresh via cookie.
      * @return ApiResponse<NativeTokenResponse?>
      * @throws IllegalStateException If the request is not correctly configured
      * @throws IOException Rethrows the OkHttp execute method exception
@@ -258,7 +258,7 @@ open class AuthApi(basePath: kotlin.String = defaultBasePath, client: Call.Facto
     /**
      * To obtain the request config of the operation refresh
      *
-     * @param refreshRequest Optionnel — clients natifs. Le web envoie le refresh via cookie.
+     * @param refreshRequest Optionnel - clients natifs. Le web envoie le refresh via cookie.
      * @return RequestConfig
      */
     fun refreshRequestConfig(refreshRequest: RefreshRequest) : RequestConfig<RefreshRequest> {

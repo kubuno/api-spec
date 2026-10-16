@@ -47,7 +47,7 @@ open class AuthAPI {
 
     /**
 
-     - parameter refreshRequest: (body) Optionnel — clients natifs. Le web envoie le refresh via cookie. 
+     - parameter refreshRequest: (body) Optionnel - clients natifs. Le web envoie le refresh via cookie. 
      - returns: Void
      */
     @available(macOS 10.15, iOS 13.0, tvOS 13.0, watchOS 6.0, *)
@@ -57,7 +57,7 @@ open class AuthAPI {
 
     /**
      - POST /api/v1/auth/logout
-     - parameter refreshRequest: (body) Optionnel — clients natifs. Le web envoie le refresh via cookie. 
+     - parameter refreshRequest: (body) Optionnel - clients natifs. Le web envoie le refresh via cookie. 
      - returns: RequestBuilder<Void> 
      */
     open class func logoutWithRequestBuilder(refreshRequest: RefreshRequest) -> RequestBuilder<Void> {
@@ -80,7 +80,7 @@ open class AuthAPI {
 
     /**
 
-     - parameter refreshRequest: (body) Optionnel — clients natifs. Le web envoie le refresh via cookie. 
+     - parameter refreshRequest: (body) Optionnel - clients natifs. Le web envoie le refresh via cookie. 
      - returns: NativeTokenResponse
      */
     @available(macOS 10.15, iOS 13.0, tvOS 13.0, watchOS 6.0, *)
@@ -90,7 +90,7 @@ open class AuthAPI {
 
     /**
      - POST /api/v1/auth/refresh
-     - parameter refreshRequest: (body) Optionnel — clients natifs. Le web envoie le refresh via cookie. 
+     - parameter refreshRequest: (body) Optionnel - clients natifs. Le web envoie le refresh via cookie. 
      - returns: RequestBuilder<NativeTokenResponse> 
      */
     open class func refreshWithRequestBuilder(refreshRequest: RefreshRequest) -> RequestBuilder<NativeTokenResponse> {

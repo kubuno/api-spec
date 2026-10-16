@@ -25,4 +25,4 @@ $GEN generate -i openapi.json -g kotlin -o clients/kotlin \
   --additional-properties=packageName=com.kubuno.api,library=jvm-okhttp4,serializationLibrary=kotlinx_serialization \
   >/dev/null
 
-echo "✓ done — clients in clients/swift and clients/kotlin"
+echo "✓ done - clients in clients/swift and clients/kotlin"

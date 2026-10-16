@@ -49,14 +49,14 @@ class AuthApiTest : ShouldSpec() {
         // to test logout
         should("test logout") {
             // uncomment below to test logout
-            //val refreshRequest : RefreshRequest =  // RefreshRequest | Optionnel — clients natifs. Le web envoie le refresh via cookie.
+            //val refreshRequest : RefreshRequest =  // RefreshRequest | Optionnel - clients natifs. Le web envoie le refresh via cookie.
             //apiInstance.logout(refreshRequest)
         }
 
         // to test refresh
         should("test refresh") {
             // uncomment below to test refresh
-            //val refreshRequest : RefreshRequest =  // RefreshRequest | Optionnel — clients natifs. Le web envoie le refresh via cookie.
+            //val refreshRequest : RefreshRequest =  // RefreshRequest | Optionnel - clients natifs. Le web envoie le refresh via cookie.
             //val result : NativeTokenResponse = apiInstance.refresh(refreshRequest)
             //result shouldBe ("TODO")
         }

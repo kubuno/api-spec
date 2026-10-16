@@ -53,7 +53,7 @@
         ],
         "operationId": "logout",
         "requestBody": {
-          "description": "Optionnel — clients natifs. Le web envoie le refresh via cookie.",
+          "description": "Optionnel - clients natifs. Le web envoie le refresh via cookie.",
           "content": {
             "application/json": {
               "schema": {
@@ -77,7 +77,7 @@
         ],
         "operationId": "refresh",
         "requestBody": {
-          "description": "Optionnel — clients natifs. Le web envoie le refresh via cookie.",
+          "description": "Optionnel - clients natifs. Le web envoie le refresh via cookie.",
           "content": {
             "application/json": {
               "schema": {

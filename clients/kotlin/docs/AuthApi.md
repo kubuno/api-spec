@@ -68,7 +68,7 @@ No authorization required
 //import com.kubuno.api.models.*
 
 val apiInstance = AuthApi()
-val refreshRequest : RefreshRequest =  // RefreshRequest | Optionnel — clients natifs. Le web envoie le refresh via cookie.
+val refreshRequest : RefreshRequest =  // RefreshRequest | Optionnel - clients natifs. Le web envoie le refresh via cookie.
 try {
     apiInstance.logout(refreshRequest)
 } catch (e: ClientException) {
@@ -83,7 +83,7 @@ try {
 ### Parameters
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **refreshRequest** | [**RefreshRequest**](RefreshRequest.md)| Optionnel — clients natifs. Le web envoie le refresh via cookie. | |
+| **refreshRequest** | [**RefreshRequest**](RefreshRequest.md)| Optionnel - clients natifs. Le web envoie le refresh via cookie. | |
 
 ### Return type
 
@@ -111,7 +111,7 @@ No authorization required
 //import com.kubuno.api.models.*
 
 val apiInstance = AuthApi()
-val refreshRequest : RefreshRequest =  // RefreshRequest | Optionnel — clients natifs. Le web envoie le refresh via cookie.
+val refreshRequest : RefreshRequest =  // RefreshRequest | Optionnel - clients natifs. Le web envoie le refresh via cookie.
 try {
     val result : NativeTokenResponse = apiInstance.refresh(refreshRequest)
     println(result)
@@ -127,7 +127,7 @@ try {
 ### Parameters
 | Name | Type | Description  | Notes |
 | ------------- | ------------- | ------------- | ------------- |
-| **refreshRequest** | [**RefreshRequest**](RefreshRequest.md)| Optionnel — clients natifs. Le web envoie le refresh via cookie. | |
+| **refreshRequest** | [**RefreshRequest**](RefreshRequest.md)| Optionnel - clients natifs. Le web envoie le refresh via cookie. | |
 
 ### Return type
 
