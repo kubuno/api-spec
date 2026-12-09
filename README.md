@@ -20,8 +20,11 @@
 
 ---
 
-The OpenAPI 3.1 description of the Kubuno API surface used by the **native
-mobile apps** (iOS / Android), plus the generated typed clients.
+The OpenAPI 3.1 description of the Kubuno API surface used by **native clients**
+(iOS / Android and any third-party app), plus the generated typed clients. The
+Kubuno mobile apps themselves are written in Rust and live in their module
+repositories, on the shared engine in [`kubuno/core`](https://github.com/kubuno/core) (`mobile/`); the Swift and
+Kotlin clients here are for apps that prefer a generated, typed client.
 
 ## Contents
 
